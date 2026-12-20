@@ -1,0 +1,5 @@
+# Fins de ligne LF partout (Linux et Windows partagent le même dépôt)
+* text=auto eol=lf
+*.png binary
+*.jpg binary
+*.pdf binary

@@ -1,0 +1,13 @@
+# Obsidian : état local de l'interface
+.obsidian/workspace*.json
+.trash/
+
+# Fichiers de travail non versionnés
+downloads/
+scratch/
+
+# Système
+__pycache__/
+.DS_Store
+Thumbs.db
+desktop.ini
