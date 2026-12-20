@@ -1,7 +1,6 @@
 # Onboarding
 
-> **Facultatif (15-20 min).** Réponds librement, même en vrac, puis dis à ton agent : « lance l'onboarding ».
-> Pas envie ? Dis-lui « skip l'onboarding » : il te demandera seulement ton prénom et complétera le reste au fil de vos échanges.
+> **15-20 min.** Réponds librement, même en vrac, puis dis à ton agent : « lance l'onboarding ». Tant qu'il n'est pas fait, l'agent te le reproposera à chaque session.
 
 - **Mon prénom :**
 - **Le nom que je veux donner à mon agent :** (optionnel)

@@ -59,8 +59,8 @@ def main() -> None:
 
     if not manifeste.exists():
         out.append(
-            "🚀 Pas encore de Manifeste : proposer l'onboarding (MODE 1 d'AGENTS.md, ~15 min), "
-            "en précisant qu'il peut être sauté."
+            "🚀 Onboarding pas encore fait : le proposer (MODE 1 d'AGENTS.md, 15-20 min). "
+            "S'il est reporté, le reproposer à la prochaine session."
         )
 
     prio = read(ROOT / "PRIORITES.md").strip()

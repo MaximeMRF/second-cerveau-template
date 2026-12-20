@@ -4,7 +4,7 @@ Un système de notes en Markdown piloté par un agent IA. Fonctionne avec **n'im
 
 ## Démarrer
 1. Lance ton agent dans ce dossier.
-2. **Onboarding (facultatif, 15-20 min) :** remplis `0 INBOX/Onboarding.md` puis dis « lance l'onboarding ». Pour s'en passer : « skip l'onboarding ».
+2. **Onboarding (15-20 min) :** remplis `0 INBOX/Onboarding.md` puis dis « lance l'onboarding ». Tant qu'il n'est pas fait, l'agent le repropose à chaque session.
 3. Ensuite, jette tes idées brutes dans `0 INBOX/` et demande « trie l'inbox ». Pour une tâche importante : « ajoute X aux priorités ».
 
 ## Ce que fait l'agent

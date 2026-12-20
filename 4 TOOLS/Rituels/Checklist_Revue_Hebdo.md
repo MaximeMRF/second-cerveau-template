@@ -8,7 +8,6 @@
 
 ## 1. Vider (10 min)
 - [ ] `0 INBOX/` : trier chaque note selon le MODE 2 d'`AGENTS.md`.
-- [ ] `Clippings/` (s'il existe) : capsule, `5 RESSOURCES/` ou suppression. Ne pas réécrire la source brute.
 - [ ] Fichiers en vrac à la racine (images, exports) : ranger ou supprimer.
 
 ## 2. Revoir les priorités (5 min)
