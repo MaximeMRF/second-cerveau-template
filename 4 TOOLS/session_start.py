@@ -20,6 +20,7 @@ except (AttributeError, ValueError):
 
 ROOT = Path(__file__).resolve().parent.parent
 TODAY = date.today()
+RITUALS_AFTER_DAYS = 14  # pas de quiz ni de revue juste après l'onboarding
 DATE_ROW = re.compile(r"^\| (\d{4}-\d{2}-\d{2})", re.MULTILINE)
 
 
@@ -33,6 +34,18 @@ def read(path: Path) -> str:
 def first_name() -> str:
     m = re.search(r"\*\*Prénom :\*\*\s*(.+)", read(ROOT / "2 CAPS" / "Manifeste_Personnel.md"))
     return m.group(1).strip() if m and m.group(1).strip() else "l'utilisateur"
+
+
+def rituals_open() -> bool:
+    """Faux pendant les 14 jours qui suivent l'onboarding. Sans date lisible : vrai."""
+    m = re.search(
+        r"\*\*Onboarding fait le :\*\*\s*(\d{4}-\d{2}-\d{2})",
+        read(ROOT / "2 CAPS" / "Manifeste_Personnel.md"),
+    )
+    try:
+        return not m or (TODAY - date.fromisoformat(m.group(1))).days >= RITUALS_AFTER_DAYS
+    except ValueError:
+        return True
 
 
 def last_entry(journal: Path):
@@ -59,7 +72,8 @@ def main() -> None:
 
     if not manifeste.exists():
         out.append(
-            "🚀 Onboarding pas encore fait : le proposer (MODE 1 d'AGENTS.md, 15-20 min). "
+            "🚀 Onboarding pas encore fait : le proposer (MODE 1 d'AGENTS.md, 3 questions, 5 min). "
+            "L'utilisateur débute sûrement : le guider pas à pas, une question à la fois, sans jargon. "
             "S'il est reporté, le reproposer à la prochaine session."
         )
 
@@ -78,7 +92,7 @@ def main() -> None:
         ("🧠 Quiz hebdo", journaux / "Journal_Quiz_Hebdo.md", "4 TOOLS/Rituels/Quiz_Hebdo.md", True),
         ("🗂️ Revue hebdo", journaux / "Journal_Revue_Hebdo.md", "4 TOOLS/Rituels/Checklist_Revue_Hebdo.md", False),
     ]
-    if manifeste.exists():
+    if manifeste.exists() and rituals_open():
         for label, journal, procedure, anytime in rituals:
             if not journal.exists():
                 continue

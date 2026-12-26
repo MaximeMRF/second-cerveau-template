@@ -1,14 +1,9 @@
 # Onboarding
 
-> **15-20 min.** Réponds librement, même en vrac, puis dis à ton agent : « lance l'onboarding ». Tant qu'il n'est pas fait, l'agent te le reproposera à chaque session.
+> **Rien à remplir ici.** Dis simplement à ton agent : « lance l'onboarding ». Il te pose 3 questions, une par une (5 min).
+>
+> Tu préfères écrire ? Réponds ci-dessous, même en vrac, puis dis la même phrase.
 
 - **Mon prénom :**
-- **Le nom que je veux donner à mon agent :** (optionnel)
-- **Qui je suis (métier, situation, ce qui me définit) :**
-- **Mes responsabilités permanentes (travail, santé, finances, famille…) :**
-- **Mes projets en cours :**
-- **Ce qui m'intéresse / m'obsède en ce moment :**
-- **Ce qui me bloque ou me fait procrastiner :**
-- **Comment je préfère travailler (action rapide ou structure, moments de la journée…) :**
-
-### 🤖 Questions de l'Agent
+- **Ce que j'ai en tête en ce moment (à faire, projets, idées, rendez-vous) :**
+- **Ce qui me stresse ou me pèse le plus :**
