@@ -172,7 +172,10 @@ Les procédures sont dans `4 TOOLS/Rituels/`, les journaux dans `5 RESSOURCES/00
 - **Quiz hebdo (mémoriser) :** quand le rappel s'affiche ou que l'utilisateur dit « quiz », suivre `4 TOOLS/Rituels/Quiz_Hebdo.md`.
 - **Revue hebdo (revoir les projets) :** quand le rappel s'affiche ou que l'utilisateur dit « revue », suivre `4 TOOLS/Rituels/Checklist_Revue_Hebdo.md` (20-30 min).
 
-### 6. Tâches répétées → proposer une procédure
+### 6. Vidéos YouTube
+Quand l'utilisateur donne un lien YouTube ou demande de résumer une vidéo, suivre `4 TOOLS/Rituels/Video_en_Note.md` (résumé, puis fiche s'il le souhaite). N'en parle pas avant : c'est une nouveauté à montrer au moment où elle sert.
+
+### 7. Tâches répétées → proposer une procédure
 Quand une même demande revient **2 ou 3 fois**, propose (sans la créer sans accord) de l'outiller :
 - même action à chaque fois → un **script** ou une **checklist** dans `4 TOOLS/` ;
 - une méthode existe mais il faut du jugement → une **procédure** dans `4 TOOLS/Rituels/` (lisible par tout agent), référencée dans ce fichier ; si l'outil le permet, ajouter un raccourci qui pointe vers elle (ex. un skill Claude dans `.claude/skills/`) ;

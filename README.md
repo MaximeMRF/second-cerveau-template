@@ -13,6 +13,7 @@ Pas à l'aise ? C'est prévu : l'agent te guide pas à pas. Si tu es perdu, dis-
 - **À chaque session :** rappelle `PRIORITES.md` (dates proches ou dépassées en premier).
 - **Chaque projet** a une section « État actuel » : l'agent reprend où vous en étiez sans tout relire.
 - **Le week-end, à partir de 2 semaines d'utilisation :** propose un **quiz** sur une de tes fiches (pour retenir) et une **revue** des projets (20-30 min).
+- **Quand tu colles un lien YouTube :** te résume la vidéo, puis en fait une fiche rangée si tu veux (il faut Python et une vidéo avec sous-titres).
 - **Quand une demande revient souvent :** propose d'en faire une procédure ou un script.
 
 ## Compatibilité
@@ -20,7 +21,7 @@ Les règles sont dans `AGENTS.md`, seul fichier à modifier. Les autres ne font 
 
 | Outil | Lecture des règles | Rappels de début de session |
 |---|---|---|
-| Claude Code | `CLAUDE.md` → `AGENTS.md` | Automatiques (hook dans `.claude/settings.json`) + commandes `/quiz-hebdo`, `/revue-hebdo` |
+| Claude Code | `CLAUDE.md` → `AGENTS.md` | Automatiques (hook dans `.claude/settings.json`) + commandes `/quiz-hebdo`, `/revue-hebdo`, `/video-en-note` |
 | Gemini CLI | `GEMINI.md` → `AGENTS.md` | L'agent lance le script lui-même |
 | Codex, GitHub Copilot, Cursor, Windsurf, opencode… | `AGENTS.md` directement | L'agent lance le script lui-même |
 
